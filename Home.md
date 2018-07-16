@@ -27,7 +27,7 @@ Functions similarly to the R browser() function. Allows a past execution to be s
 This function takes variable names as parameters. It returns each instance where those variables were assigned new values, what the value is, and the value's type. Alternatively, pass the variable name and receive back whether or not the variable's type changed throughout execution. 
 
 ### debug.from.type
-
+Given a variable name and type, returns the lines where the variable is that type.
 
 ### debug.from.line
 Given script line numbers will return the referenced variables on that line and what their values were post-execution of that line. Alternatively, will provide the state of the script's execution at those lines.
