@@ -25,4 +25,4 @@ Calling the function on a single line, `debug.from.line(3)`, or multiple lines, 
 
 In order to examine the state of all variables up to a line in the script, set `state = TRUE`. For example, `debug.from.line(4, state = TRUE)` will return the following:
 
-[image]
+[[images/debug.from.line.4.png]]
