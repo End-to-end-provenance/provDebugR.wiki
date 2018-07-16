@@ -15,14 +15,14 @@ warning.trace <- function(x, forward = F) {
 source("./inst/testdata/test3.R")
 ```
 
-Calling `debug.from.type("y", "numeric") will return the following:
+Calling `debug.from.type("y", "numeric")` will return the following:
 
 ```{r}
   line   code
 1    2 y <- 2
 ```
 
-Alternatively, `debug.from.type("y", "character") would return:
+Alternatively, `debug.from.type("y", "character")` would return:
 
 ```{r}
   line          code
