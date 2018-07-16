@@ -1,4 +1,4 @@
-### `debug.from.line` can be used to examine the variables that exist in a script on a line-by-line basis.
+### debug.from.line can be used to examine the variables that exist in a script on a line-by-line basis.
 
 ***
 
