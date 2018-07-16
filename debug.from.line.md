@@ -17,17 +17,43 @@ source("./inst/testdata/test3.R")
 
 Calling `debug.from.line()` with no parameters will return the state of all variables at the end of execution. For the example script above, the following would be returned:
 
-
-[[images/debug.from.line.png]]
-
+```{r}
+[1] "State of all variables at end of execution:"
+       var/code           val  container dim                                 type script
+1             x  data/1-x.csv data_frame 5,2 { "type" : [ "integer", "integer" ]}      0
+2             z             5     vector   1            { "type" : [ "numeric" ]}      0
+3             y        a test     vector   1          { "type" : [ "character" ]}      0
+4             j  data/5-j.txt     vector   3               { "type" : [ "list" ]}      0
+5 warning.trace #ddg.function     vector   1          { "type" : [ "character" ]}      0
+```
 
 Calling the function on a single line, `debug.from.line(3)`, or multiple lines, `debug.from.line(1:3, 6)` will return a list of data frames, containing the variables referenced on each inputed line:
 
+```{r}
+$`1`
+  var/code          val  container dim                                 type script
+1        x data/1-x.csv data_frame 5,2 { "type" : [ "integer", "integer" ]}      0
 
-[[images/debug.from.line.1-3.6.png]]
+$`2`
+  var/code val container dim                      type script
+1        y   2    vector   1 { "type" : [ "numeric" ]}      0
 
+$`3`
+  var/code val container dim                      type script
+1        z   5    vector   1 { "type" : [ "numeric" ]}      0
+2        y   2    vector   1 { "type" : [ "numeric" ]}      0
+
+$`6`
+       var/code           val container dim                        type script
+1 warning.trace #ddg.function    vector   1 { "type" : [ "character" ]}      0
+```
 
 In order to examine the state of all variables up to a line in the script, set `state = TRUE`. For example, `debug.from.line(4, state = TRUE)` will return the following:
 
-
-[[images/debug.from.line.4.png]]
+```{r}
+$`4`
+  var/code          val  container dim                                 type script
+1        x data/1-x.csv data_frame 5,2 { "type" : [ "integer", "integer" ]}      0
+2        z            5     vector   1            { "type" : [ "numeric" ]}      0
+3        y       a test     vector   1          { "type" : [ "character" ]}      0
+```
