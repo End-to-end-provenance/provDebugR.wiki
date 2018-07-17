@@ -23,7 +23,7 @@ After the script is run the following functions can be run:
 ### debug.browser
 Functions similarly to the R browser() function. Allows a past execution to be stepped through line-by-line, forward or backward, as many times as the user wants.  
 
-### debug.variable.type
+### [[debug.variable.type|debug.variable.type]]
 This function takes variable names as parameters. It returns each instance where those variables were assigned new values, what the value is, and the value's type. Alternatively, pass the variable name and receive back whether or not the variable's type changed throughout execution. 
 
 ### [[debug.from.type|debug.from.type]]
@@ -35,10 +35,10 @@ Given a line number, will return the referenced variables on that line and what 
 ### [[debug.lineage|debug.lineage]]
 Given variables will provide the lineage, either forward or backward, of those variables. 
 
-### debug.error.trace
+### [[debug.error.trace|debug.error.trace]]
 Will return the lineage of the error a script produced (if an error exists). Can also query Stack Overflow for similar errors and provide the user the option to open one of the similar questions in the browser. 
 
-### debug.warning.trace
+### [[debug.warning.trace|debug.warning.trace]]
 Will return the lineage of the warnings a script produced (if a warning exists).
 
 
