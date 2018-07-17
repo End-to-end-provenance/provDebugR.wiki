@@ -5,13 +5,12 @@ This function brings up an interactive debugger that works similarly to the R br
 
 ## Table of Contents
 ### [Initializing](#init)
-### [Help](#Help)
-### 
+### [Help](#help)
+### [Moving Forward](#mvf)
 
 ## Usage
 
-### Initializing <a name="init"></a>
-Given the following script named "testScript.R"
+All of the examples in the Usage section are based on the following script named "testScript.R"
 ```{r}
 x <- 1
 foo <- "bar"
@@ -19,6 +18,8 @@ a <- x + 2
 bar <- "foo"
 z <- a * 7
 ```
+
+### Initializing <a name="init"></a>
 
 Calling `debug.browser()` after `debug.init("testScript.R")` has been run, will produce the following,
 ```{r}
@@ -29,7 +30,7 @@ Debug>
 ```
 `Debug>` is a prompt, similar to the normal `>` console prompt or the `Browser[1]>` prompt when debugging.
 
-### Help <a name="Help"></a>
+### Help <a name="help"></a>
 Entering `help` will produce the following,
 
 ```{r}
@@ -47,3 +48,7 @@ This is a postmortem debugger for R
  help - brings up this dialog 
  Q - quits the debugger
 ```
+
+### Moving Forward <a name="mvf"></a>
+After [initialization](#init) To move forward, the n or n* commands bring you forward in execution. 
+
