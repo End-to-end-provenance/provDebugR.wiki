@@ -26,7 +26,7 @@ z <- a * 7
 
 To initialize, run `debug.init("testScript.R")`.
 
-After, calling `debug.browser()` will produce the following,
+Calling `debug.browser()` will produce the following,
 ```{r}
 Debugger initialized, type "help" for more information or Q to quit
 testScript.R
