@@ -4,11 +4,13 @@ This function brings up an interactive debugger that works similarly to the R br
 ***Note** this function takes no parameters and has no return value.
 
 ## Table of Contents
+### [Initializing](#init)
 ### [Help](#Help)
+### 
 
 ## Usage
 
-### Initializing 
+### Initializing <a name="init"></a>
 Given the following script named "testScript.R"
 ```{r}
 x <- 1
