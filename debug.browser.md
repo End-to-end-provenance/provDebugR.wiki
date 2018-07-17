@@ -1,1 +1,2 @@
-Functions similarly to the R browser() function. Allows a past execution to be stepped through line-by-line, forward or backward, as many times as the user wants.
+### Description
+This function brings up an interactive debugger that works similarly to the R browser() function. Any execution of a script can be explored by stepping through the code line-by-line an infinite number of times. 
