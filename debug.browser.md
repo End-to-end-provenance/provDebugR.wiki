@@ -4,7 +4,7 @@ This function brings up an interactive debugger that works similarly to the R br
 ***Note** this function takes no parameters and has no return value.
 
 ## Table of Contents
-### [Initializing](#init)
+### [Initializing and Quitting](#init)
 ### [Help](#help)
 ### [Moving Forward](#mvf)
 ### [Moving Backward](#mvb)
@@ -22,7 +22,7 @@ bar <- "foo"
 z <- a * 7
 ```
 
-### Initializing <a name="init"></a>
+### Initializing and Quitting <a name="init"></a>
 
 To initialize, run `debug.init("testScript.R")`.
 
@@ -34,6 +34,13 @@ testScript.R
 Debug>
 ```
 `Debug>` is a prompt, similar to the normal `>` console prompt or the `Browser[1]>` prompt when debugging.
+
+Entering `Q` will quit the browser.
+```{r}
+Debug> Q
+[1] "Quitting"
+>
+```
 
 ### Help <a name="help"></a>
 Entering `help` will produce the following,
@@ -55,7 +62,7 @@ This is a postmortem debugger for R
 ```
 
 ### Moving Forward <a name="mvf"></a>
-After [initialization](#init) To move forward, the n commands bring you forward in execution. 
+After [initialization](#init), to move forward, the n commands bring you forward in execution. 
 Given the following state of execution,
 ```{r}
 1: x <- 1
@@ -86,7 +93,7 @@ Debug>
 ```
 
 ### Moving Backward <a name="mvb"></a>
-After [initialization](#init) To move backward, the b commands bring you backward in execution. 
+After [initialization](#init), to move backward, the b commands bring you backward in execution. 
 Given the following state of execution,
 ```{r}
 4: bar <- "foo"
@@ -111,7 +118,7 @@ Debug>
 
 ### Locating Yourself and Jumping Anywhere <a name="ltp"></a>
 
-To find which line of execution you are currently at, enter `l`
+After [initialization](#init), to find which line of execution you are currently at, enter `l`
 ```{r}
 Debug> l
 3: a <- x + 2
@@ -132,7 +139,7 @@ Debug>
 ***Note** This will jump to lines with code. If a line is specified that does not have code, the line closest that occurs before the specified line will be chosen. Example, specifying `l8` here will jump to line 5. If line 5 and 4 had no code, line 6 had code, and line 5 was chosen, execution will jump to *line 3*. 
 
 ### Getting the Simulated Execution Environment <a name="mve"></a>
-To find which variables are present at any point in execution enter `ls`*.
+After [initialization](#init), to find which variables are present at any point in execution enter `ls`*.
 ```{r}
 3: a <- x + 2
 Debug> ls
@@ -154,14 +161,18 @@ Debug>
 
 To actually be able to use the variables and their values in your current environment, enter `mv` to move the simulated environment to your current environment. 
 
-Image Placeholder
+Pre-Move Environment:
+
+<img src="https://github.com/ProvTools/provDebugR/wiki/images/env1.png" width="35%" height="35%" />
 
 ```{r}
 Debug> ls
 [1] "x"   "foo"
 Debug> mv
 ```
-Image Placeholder
+Post-Move Environment:
+
+<img src="https://github.com/ProvTools/provDebugR/wiki/images/env2.png" width="35%" height="35%" />
 
 
 
