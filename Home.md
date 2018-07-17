@@ -20,7 +20,7 @@ ProvDebugR relies upon the user executing their script through the debugging int
 
 After the script is run the following functions can be run:
 
-### debug.browser
+### [[debug.browser|debug.browser]]
 Functions similarly to the R browser() function. Allows a past execution to be stepped through line-by-line, forward or backward, as many times as the user wants.  
 
 ### [[debug.variable.type|debug.variable.type]]
