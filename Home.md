@@ -30,7 +30,7 @@ This function takes variable names as parameters. It returns each instance where
 Given a variable name and type, returns the lines where the variable is that type.
 
 ### [[debug.from.line|debug.from.line]]
-Given a line number, it will return the referenced variables on that line and what their values are post-execution of that line. Alternatively, will provide the state of the script's execution at that line.
+Given a line number, will return the referenced variables on that line and what their values are post-execution of that line. Alternatively, will provide the state of the script's execution at that line.
 
 ### [[debug.lineage|debug.lineage]]
 Given variables will provide the lineage, either forward or backward, of those variables. 
