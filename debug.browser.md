@@ -4,7 +4,7 @@ This function brings up an interactive debugger that works similarly to the R br
 ***Note** this function takes no parameters and has no return value.
 
 ## Table of Contents
-### [Help](Help)
+### [Help](#Help)
 
 ## Usage
 
