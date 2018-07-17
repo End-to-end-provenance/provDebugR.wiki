@@ -13,3 +13,12 @@ debug.error.trace(stack.overflow = F)
 A data frame with all the lines that led to an error's creation. If `stack.overflow = T`, returns a list of Stack Overflow queries.
 
 ***
+### Usage
+
+A sample script:
+```{r}
+x <- 1
+a <- 5
+y <- 2
+x <- b + y
+```
