@@ -45,7 +45,7 @@ Calling `debug.from.line()` with no parameters will return the state of all vari
 5 warning.trace #ddg.function     vector   1          { "type" : [ "character" ]}      0
 ```
 
-Calling the function on a single line, `debug.from.line(3)`, or multiple lines, `debug.from.line(1:3, 6)` will return a list of data frames, containing the variables referenced on each inputed line:
+Calling the function on a single line, `debug.from.line(3)`, or multiple lines, `debug.from.line(1:3, 6)`, will return a list of data frames, containing the variables referenced on each inputed line:
 
 ```{r}
 $`1`
