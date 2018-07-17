@@ -1,10 +1,10 @@
 ## Description
 This function brings up an interactive debugger that works similarly to the R browser() function. Any execution of a script can be explored by stepping through the code line-by-line an infinite number of times. 
 
-## Table of Contents
-### [Initializing](###Help)
-
 ***Note** this function takes no parameters and has no return value.
+
+## Table of Contents
+### [Help](Help)
 
 ## Usage
 
@@ -27,7 +27,7 @@ Debug>
 ```
 `Debug>` is a prompt, similar to the normal `>` console prompt or the `Browser[1]>` prompt when debugging.
 
-###Help
+###Help <a name="Help"></a>
 Entering `help` will produce the following,
 
 ```{r}
