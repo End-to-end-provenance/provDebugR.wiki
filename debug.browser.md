@@ -27,7 +27,7 @@ Debug>
 ```
 `Debug>` is a prompt, similar to the normal `>` console prompt or the `Browser[1]>` prompt when debugging.
 
-###Help <a name="Help"></a>
+### Help <a name="Help"></a>
 Entering `help` will produce the following,
 
 ```{r}
