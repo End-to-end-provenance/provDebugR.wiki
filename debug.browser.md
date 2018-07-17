@@ -1,0 +1,1 @@
+Functions similarly to the R browser() function. Allows a past execution to be stepped through line-by-line, forward or backward, as many times as the user wants.
