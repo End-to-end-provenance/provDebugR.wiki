@@ -1,7 +1,7 @@
 ### Description
 Debug from line can be used to examine the variables that exist in a script on a line-by-line basis.
 
-Given script line numbers will return the referenced variables on that line and what their values were post-execution of that line. Alternatively, will provide the state of the script's execution at those lines.
+Given a line number, it will return the referenced variables on that line and what their values are post-execution of that line. Alternatively, will provide the state of the script's execution at that line.
 
 ```{r}
 debug.from.line(..., state = F, script.num = 0)
