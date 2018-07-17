@@ -24,6 +24,8 @@ The variable name `"x"` is passed to the function. The function will return a `l
 
 The function is called in the following way, `debug.lineage("x", list("y","z"))`. The function will return a `list` object of three elements. The first will be a `data.frame` named `x`. The second will be a `data.frame` named `y`. The third will be a `data.frame` named `z`. 
 
+***
+
 ### Usage
 Given the following script:
 ```{r}
