@@ -22,3 +22,29 @@ a <- 5
 y <- 2
 x <- b + y
 ```
+
+Calling `debug.error.trace()` on the sample script above would return the following:
+
+```{r}
+Your Error: Error in eval(annot, environ, NULL): object 'b' not found 
+  script line       code
+1      0    3     y <- 2
+2      0    4 x <- b + y
+```
+
+In order to search Stack Overflow for similar errors, set `stack.overflow = T`. For example, `debug.error.trace(stack.overflow = T)` would return:
+```{r}
+Your Error: Error in eval(annot, environ, NULL): object 'b' not found 
+[1] "Object not found error with ddply inside a function"                
+[2] "Error in eval(expr, envir, enclos) : object not found"              
+[3] "data.table throws &quot;object not found&quot; error"               
+[4] "Object not found error with ggplot2"                                
+[5] "Data object not found when deploying shiny app"                     
+[6] "ggplot object not found error when adding layer with different data"
+
+Choose a numeric value that matches your error the best or q to quit: 
+q
+  script line       code
+1      0    3     y <- 2
+2      0    4 x <- b + y
+```
