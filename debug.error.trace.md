@@ -43,8 +43,9 @@ Your Error: Error in eval(annot, environ, NULL): object 'b' not found
 [6] "ggplot object not found error when adding layer with different data"
 
 Choose a numeric value that matches your error the best or q to quit: 
-q
+2
   script line       code
 1      0    3     y <- 2
 2      0    4 x <- b + y
 ```
+Upon choosing a query, the corresponding Stack Overflow page will open in your browser.
