@@ -7,15 +7,6 @@ This function brings up an interactive debugger that works similarly to the R br
 ***Note** this function takes no parameters and has no return value.
 
 ## Usage
-## Usage
-## Usage
-## Usage
-## Usage
-## Usage
-## Usage
-## Usage
-## Usage
-## Usage
 
 ### Initializing 
 Given the following script named "testScript.R"
