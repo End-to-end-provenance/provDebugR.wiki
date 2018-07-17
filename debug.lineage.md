@@ -33,3 +33,35 @@ a <- x + 2
 bar <- "foo"
 z <- a * 7
 ```
+running `debug.lineage("z")`
+produces the following,
+```{r}
+$z
+  script line       code
+1      0    1     x <- 1
+2      0    3 a <- x + 2
+3      0    5 z <- a * 7
+```
+
+`debug.lineage(list("z", "a"))` or `debug.lineage("z", "a")` produces the following,
+```{r}
+$z
+  script line       code
+1      0    1     x <- 1
+2      0    3 a <- x + 2
+3      0    5 z <- a * 7
+
+$a
+  script line       code
+1      0    1     x <- 1
+2      0    3 a <- x + 2
+```
+
+Finally, `> debug.lineage("x", forward = T)` produces the following,
+```{r}
+$x
+  script line       code
+1      0    1     x <- 1
+2      0    3 a <- x + 2
+3      0    5 z <- a * 7
+```
