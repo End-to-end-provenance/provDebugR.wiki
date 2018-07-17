@@ -1,6 +1,22 @@
-### debug.from.line can be used to examine the variables that exist in a script on a line-by-line basis.
+### Description
+Debug from line can be used to examine the variables that exist in a script on a line-by-line basis.
+
+```{r}
+debug.from.line(..., state = F, script.num = 0)
+```
+***
+### Parameters
+`...` Line(s) to examine. Can be a single line, vector, list, or range of lines.
+
+`state` If FALSE, returns the references to variables on inputed line(s). If TRUE, returns the state of all variables up to that point in execution. Default is FALSE.
+
+`script.num` If 0, only examines variables from the main script. If 1 or higher, examines variables from further nested source scripts. Default is 0.
+
+### Return Value
+A list of one data frame per line, containing information about the variable(s) on that line, including the variable name (or code), value, container, container dimensions, type (in JSON format in case the variable has multiple types), and script. If no parameters were passed, returns a data frame containing the state of all variables at the end of execution.
 
 ***
+### Usage
 
 A sample script:
 ```{r} 
