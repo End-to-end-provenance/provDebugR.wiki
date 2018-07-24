@@ -30,16 +30,16 @@ This function takes variable names as parameters. It returns each instance where
 Given a variable name and type, returns the lines where the variable is that type.
 
 ### [[debug.from.line|debug.from.line]]
-Given a line number, will return the referenced variables on that line and what their values are post-execution of that line. Alternatively, will provide the state of the script's execution at that line.
+Given a line number, returns the referenced variables on that line and what their values are post-execution of that line. Alternatively, provides the state of the script's execution at that line.
 
 ### [[debug.lineage|debug.lineage]]
-Given variables will provide the lineage, either forward or backward, of those variables. 
+Given variables, provides the lineage, either forward or backward, of those variables. 
 
 ### [[debug.error.trace|debug.error.trace]]
-Will return the lineage of the error a script produced (if an error exists). Can also query Stack Overflow for similar errors and provide the user the option to open one of the similar questions in the browser. 
+Returns the lineage of the error a script produced (if an error exists). Can also query Stack Overflow for similar errors and provide the user the option to open one of the similar questions in the browser. 
 
 ### [[debug.warning.trace|debug.warning.trace]]
-Will return the lineage of the warnings a script produced (if a warning exists).
+Returns the lineage of the warnings a script produced (if a warning exists).
 
-
-
+### [[debug.gadget|debug.gadget]]
+Launches a shiny gadget in RStudio. As an add-in, can also be bound to a keystroke.
