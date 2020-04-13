@@ -40,7 +40,12 @@ z <- 3
 cor(c(x, x), c(y, z))
 ```
 Running this script will result in 2 warnings, the first from line 1, and the
-second from line 6.
+second from line 6:
+```
+Warning messages:
+1: In eval(annot, environ, NULL) : This is a test
+2: In cor(c(x, x), c(y, z)) : the standard deviation is zero
+```
 
 ### 1. Obtaining the lineage for a warning
 Calling `debug.warning(2)` will give the backwards lineage of the second warning:
