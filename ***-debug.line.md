@@ -15,6 +15,14 @@ The function signature for `debug.line` is:
 debug.line(..., script.num = 1, all = FALSE)
 ```
 
+The parameters of this function are:
+* `...` : The line numbers to be queried
+* `script.num` : The script number of the queried line numbers. 
+Allows for only 1 script number to be queried per function call. 
+Defaults to script number 1 (main script).
+* `all` : If TRUE, the inputs and outputs for all lines in the specified 
+script will be returned.
+
 This function may be called only after initialising the debugger using either 
 `prov.debug`, `prov.debug.run`, or `prov.debug.file`. For example:
 ```
