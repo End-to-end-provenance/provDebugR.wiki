@@ -19,8 +19,7 @@ debug.variable(..., val.type = NA, script.num = 1, all = FALSE)
 The paremeters of this function are:
 * `...` : The variable names to be queried.
 * `val.type` : 	Optional. If not NA, this filters the results to contain 
-only instances where the valType (container or type) has the queried type. 
-Only one type may be queried per function call.
+only instances where the valType (container or type) has the queried type.
 * `script.num` : The script number of the queried variables. 
 Defaults to script number 1 (main script).
 * `all` : If TRUE, results for all variables of the specified script will be returned.
@@ -28,11 +27,78 @@ Defaults to script number 1 (main script).
 This function may be called only after initialising the debugger using either 
 `prov.debug`, `prov.debug.run`, or `prov.debug.file`. For example:
 ```
-prov.debug.run("test.R")
+prov.debug.run("myScript.R")
 debug.variable("x")
 debug.variable(all = TRUE)
 debug.variable("a", "b", "x", val.type = "logical")
 debug.variable("a", "b", "x", script.num = 3)
-
 ```
+Only 1 script number and/or valType may be queried per function call.
+
+
 ## Output Examples
+Let `myScript.R` be the following:
+```
+a <- "one"
+a <- "two"
+a <- 1L
+a <- 2L
+
+b <- 3L
+b <- 4L
+b <- "five"
+```
+
+### 1. Checking for all instances of a variable
+The result for `debug.variable("a")` is:
+```
+$a
+  value container dimension      type scriptNum startLine       code
+1 "one"    vector         1 character         1         1 a <- "one"
+2 "two"    vector         1 character         1         2 a <- "two"
+3     1    vector         1   integer         1         3    a <- 1L
+4     2    vector         1   integer         1         4    a <- 2L
+```
+
+### 2. Checking for all instances of a variable with a certain type
+The result for `debug.variable("a", val.type = "integer")` is:
+```
+$a
+  value container dimension    type scriptNum startLine    code
+1     1    vector         1 integer         1         3 a <- 1L
+2     2    vector         1 integer         1         4 a <- 2L
+```
+
+### 3. Checking for all instances of multiple variables
+When multiple variables are queried, the results for each variable are
+bound together in a list, resulting a list of data frames.
+
+The result for `debug.variable("a","b")` is:
+```
+$a
+  value container dimension      type scriptNum startLine       code
+1 "one"    vector         1 character         1         1 a <- "one"
+2 "two"    vector         1 character         1         2 a <- "two"
+3     1    vector         1   integer         1         3    a <- 1L
+4     2    vector         1   integer         1         4    a <- 2L
+
+$b
+   value container dimension      type scriptNum startLine        code
+1      3    vector         1   integer         1         6     b <- 3L
+2      4    vector         1   integer         1         7     b <- 4L
+3 "five"    vector         1 character         1         8 b <- "five"
+```
+
+### 4. Checking for all instances of a multiple variables with a certain type
+The result for `debug.variable("a", "b", val.type = "integer")` is:
+```
+$a
+  value container dimension    type scriptNum startLine    code
+1     1    vector         1 integer         1         3 a <- 1L
+2     2    vector         1 integer         1         4 a <- 2L
+
+$b
+  value container dimension    type scriptNum startLine    code
+1     3    vector         1 integer         1         6 b <- 3L
+2     4    vector         1 integer         1         7 b <- 4L
+```
