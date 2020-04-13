@@ -31,6 +31,7 @@ x <- 1:3
 y <- c("a", "b", "c")
 xy <- data.frame(x, y, stringsAsFactors = FALSE)
 print(xy)
+x
 ```
 
 ### 1. The line has both inputs and output data nodes
@@ -54,4 +55,40 @@ Variables `x` and `y` are listed in the 'input' table as they are used in the pr
 
 Variable `xy` is listed in the 'output' as the result from the 
 procedure is assigned to that variable.
+
+### 2. The line has either inputs or outputs
+If the line has only inputs or outputs, an `NA` will be put in the place of the
+data frame with no data nodes listed.
+
+Line 1 (`x <- 1:3`) has no inputs, so the result for `debug.line(1)` is:
+```
+Results for:
+  startLine scriptNum     code
+1         1         1 x <- 1:3
+
+$`1`
+$`1`$input
+[1] NA
+
+$`1`$output
+  name value container dimension    type
+1    x 1 2 3    vector         3 integer
+```
+
+Line 5 (`x`) has no outputs, so the result for `debug.line(5)` is:
+```
+Results for:
+  startLine scriptNum code
+1         5         1    x
+
+$`1`
+$`1`$input
+  name value container dimension    type
+1    x 1 2 3    vector         3 integer
+
+$`1`$output
+[1] NA
+```
+
+### 3. Results for multiple line queries
 
