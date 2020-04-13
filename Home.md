@@ -1,4 +1,4 @@
-## Welcome to the provDebugR wiki!
+# Welcome to the provDebugR wiki!
 
 Welcome! This wiki is designed to help users make use of and better understand
 provDebugR.
