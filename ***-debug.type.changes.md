@@ -19,7 +19,7 @@ debug.type.changes(var = NA)
 ```
 
 The parameter of this function is:
-* `var` : Optional. Variable name(s) to be queried. If not NA, the results 
+* `var` Optional. Variable name(s) to be queried. If not NA, the results 
 will be filtered to show only those with the given variable name.
 
 This function may be called only after initialising the debugger using either 
