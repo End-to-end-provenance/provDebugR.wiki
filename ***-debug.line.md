@@ -8,6 +8,7 @@ Each data frame contains the following columns:
 * dimension: The size of the container.
 * type: The data type(s) contained within the container.
 
+
 ## Usage
 
 The function signature for `debug.line` is:
@@ -16,11 +17,11 @@ debug.line(..., script.num = 1, all = FALSE)
 ```
 
 The parameters of this function are:
-* `...` : The line numbers to be queried
-* `script.num` : The script number of the queried line numbers. 
+* `...` The line numbers to be queried
+* `script.num` The script number of the queried line numbers. 
 Allows for only 1 script number to be queried per function call. 
 Defaults to script number 1 (main script).
-* `all` : If TRUE, the inputs and outputs for all lines in the specified 
+* `all` If TRUE, the inputs and outputs for all lines in the specified 
 script will be returned.
 
 This function may be called only after initialising the debugger using either 
@@ -33,6 +34,7 @@ debug.line(5, 10, script.num = 2)
 ```
 In the case of multiple queries, only 1 script number may be queried per
 function call.
+
 
 ## Output Examples
 Let `myScript.R` be the following:
