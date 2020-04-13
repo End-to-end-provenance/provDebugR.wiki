@@ -24,6 +24,9 @@ Defaults to script number 1 (main script).
 * `all` If TRUE, the inputs and outputs for all lines in the specified 
 script will be returned.
 
+In the case of multiple queries, only 1 script number may be queried per
+function call.
+
 This function may be called only after initialising the debugger using either 
 `prov.debug`, `prov.debug.run`, or `prov.debug.file`. For example:
 ```
@@ -32,8 +35,6 @@ debug.line(5)
 debug.line(all = TRUE)
 debug.line(5, 10, script.num = 2)
 ```
-In the case of multiple queries, only 1 script number may be queried per
-function call.
 
 
 ## Output Examples
