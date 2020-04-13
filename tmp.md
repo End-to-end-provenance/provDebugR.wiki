@@ -23,6 +23,8 @@ debug.line(5)
 debug.line(all = TRUE)
 debug.line(5, 10, script.num = 2)
 ```
+In the case of multiple queries, only 1 script number may be queried per
+function call.
 
 ## Output Examples
 Let `myScript.R` be the following:
@@ -30,7 +32,6 @@ Let `myScript.R` be the following:
 x <- 1:3
 y <- c("a", "b", "c")
 xy <- data.frame(x, y, stringsAsFactors = FALSE)
-print(xy)
 x
 ```
 
@@ -60,7 +61,7 @@ procedure is assigned to that variable.
 If the line has only inputs or outputs, an `NA` will be put in the place of the
 data frame with no data nodes listed.
 
-Line 1 (`x <- 1:3`) has no inputs, so the result for `debug.line(1)` is:
+Line 1 has no inputs, so the result for `debug.line(1)` is:
 ```
 Results for:
   startLine scriptNum     code
@@ -75,11 +76,11 @@ $`1`$output
 1    x 1 2 3    vector         3 integer
 ```
 
-Line 5 (`x`) has no outputs, so the result for `debug.line(5)` is:
+Line 4 has no outputs, so the result for `debug.line(4)` is:
 ```
 Results for:
   startLine scriptNum code
-1         5         1    x
+1         4         1    x
 
 $`1`
 $`1`$input
@@ -91,4 +92,42 @@ $`1`$output
 ```
 
 ### 3. Results for multiple line queries
+If multiple lines are queried, the results for each line will be bound into a list.
+The resulting data structure is a list of lists of 2 data frames.
 
+For example, the result for `debug.line(1,3,4)` is:
+```
+Results for:
+  startLine scriptNum                                             code
+1         1         1                                         x <- 1:3
+2         3         1 xy <- data.frame(x, y, stringsAsFactors = FALSE)
+3         4         1                                                x
+
+$`1`
+$`1`$input
+[1] NA
+
+$`1`$output
+  name value container dimension    type
+1    x 1 2 3    vector         3 integer
+
+
+$`2`
+$`2`$input
+  name       value container dimension      type
+1    x       1 2 3    vector         3   integer
+2    y "a" "b" "c"    vector         3 character
+
+$`2`$output
+  name     value  container dimension               type
+1   xy Row 1 1 a data_frame       3,2 integer, character
+
+
+$`3`
+$`3`$input
+  name value container dimension    type
+1    x 1 2 3    vector         3 integer
+
+$`3`$output
+[1] NA
+```
