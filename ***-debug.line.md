@@ -15,7 +15,7 @@ The function signature for `debug.line` is:
 debug.line(..., script.num = 1, all = FALSE)
 ```
 
-This function may be called after initialising the debugger using either 
+This function may be called only after initialising the debugger using either 
 `prov.debug`, `prov.debug.run`, or `prov.debug.file`. For example:
 ```
 prov.debug.run("myScript.R")
