@@ -1,5 +1,5 @@
-`debug.warning` returns a data frame representing the backwards lineage for each 
-warning queried.
+`debug.warning` returns a data frame representing the backwards lineage of
+(the steps leading up to) each warning queried.
 
 Each data frame contains the following columns:
 * scriptNum: The script number the data node is associated with.
