@@ -133,7 +133,7 @@ $v1
 4         1         6 v1 <- rep(v1, b)
 ```
 
-The result for `debug.lineage("b","m1", forward = TRUE)` is:
+The result for `debug.lineage("b", "m1", forward = TRUE)` is:
 ```
 $b
   scriptNum startLine                 code
