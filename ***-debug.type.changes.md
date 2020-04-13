@@ -13,7 +13,7 @@ Each data frame contains the following columns:
 
 ## Usage
 
-The function signature for `debug.type.changs` is:
+The function signature for `debug.type.changes` is:
 ```
 debug.type.changes(var = NA)
 ```
