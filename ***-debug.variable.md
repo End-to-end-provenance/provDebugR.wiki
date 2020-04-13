@@ -17,12 +17,12 @@ debug.variable(..., val.type = NA, script.num = 1, all = FALSE)
 ```
 
 The paremeters of this function are:
-* `...` : The variable names to be queried.
-* `val.type` : 	Optional. If not NA, this filters the results to contain 
+* `...` The variable names to be queried.
+* `val.type` 	Optional. If not NA, this filters the results to contain 
 only instances where the valType (container or type) has the queried type.
-* `script.num` : The script number of the queried variables. 
+* `script.num` The script number of the queried variables. 
 Defaults to script number 1 (main script).
-* `all` : If TRUE, results for all variables of the specified script will be returned.
+* `all` If TRUE, results for all variables of the specified script will be returned.
 
 This function may be called only after initialising the debugger using either 
 `prov.debug`, `prov.debug.run`, or `prov.debug.file`. For example:
@@ -37,6 +37,7 @@ Only 1 script number and/or valType may be queried per function call.
 
 
 ## Output Examples
+
 Let `myScript.R` be the following:
 ```
 a <- "one"
