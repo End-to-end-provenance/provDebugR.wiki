@@ -57,10 +57,10 @@ The result for `debug.variable("a")` is:
 ```
 $a
   value container dimension      type scriptNum scriptName startLine       code
-1 "one"    vector         1 character         1          1         1 a <- "one"
-2 "two"    vector         1 character         1          1         2 a <- "two"
-3     1    vector         1   integer         1          1         3    a <- 1L
-4     2    vector         1   integer         1          1         4    a <- 2L
+1 "one"    vector         1 character         1 myScript.R         1 a <- "one"
+2 "two"    vector         1 character         1 myScript.R         2 a <- "two"
+3     1    vector         1   integer         1 myScript.R         3    a <- 1L
+4     2    vector         1   integer         1 myScript.R         4    a <- 2L
 ```
 
 ### 2. Checking for all instances of a variable with a certain type
@@ -68,8 +68,8 @@ The result for `debug.variable("a", val.type = "integer")` is:
 ```
 $a
   value container dimension    type scriptNum scriptName startLine    code
-1     1    vector         1 integer         1          1         3 a <- 1L
-2     2    vector         1 integer         1          1         4 a <- 2L
+1     1    vector         1 integer         1 myScript.R         3 a <- 1L
+2     2    vector         1 integer         1 myScript.R         4 a <- 2L
 ```
 
 ### 3. Checking for all instances of multiple variables
@@ -80,16 +80,16 @@ The result for `debug.variable("a","b")` is:
 ```
 $a
   value container dimension      type scriptNum scriptName startLine       code
-1 "one"    vector         1 character         1          1         1 a <- "one"
-2 "two"    vector         1 character         1          1         2 a <- "two"
-3     1    vector         1   integer         1          1         3    a <- 1L
-4     2    vector         1   integer         1          1         4    a <- 2L
+1 "one"    vector         1 character         1 myScript.R         1 a <- "one"
+2 "two"    vector         1 character         1 myScript.R         2 a <- "two"
+3     1    vector         1   integer         1 myScript.R         3    a <- 1L
+4     2    vector         1   integer         1 myScript.R         4    a <- 2L
 
 $b
    value container dimension      type scriptNum scriptName startLine        code
-1      3    vector         1   integer         1          1         6     b <- 3L
-2      4    vector         1   integer         1          1         7     b <- 4L
-3 "five"    vector         1 character         1          1         8 b <- "five"
+1      3    vector         1   integer         1 myScript.R         6     b <- 3L
+2      4    vector         1   integer         1 myScript.R         7     b <- 4L
+3 "five"    vector         1 character         1 myScript.R         8 b <- "five"
 ```
 
 ### 4. Checking for all instances of a multiple variables with a certain type
@@ -97,11 +97,11 @@ The result for `debug.variable("a", "b", val.type = "integer")` is:
 ```
 $a
   value container dimension    type scriptNum scriptName startLine    code
-1     1    vector         1 integer         1          1         3 a <- 1L
-2     2    vector         1 integer         1          1         4 a <- 2L
+1     1    vector         1 integer         1 myScript.R         3 a <- 1L
+2     2    vector         1 integer         1 myScript.R         4 a <- 2L
 
 $b
   value container dimension    type scriptNum scriptName startLine    code
-1     3    vector         1 integer         1          1         6 b <- 3L
-2     4    vector         1 integer         1          1         7 b <- 4L
+1     3    vector         1 integer         1 myScript.R         6 b <- 3L
+2     4    vector         1 integer         1 myScript.R         7 b <- 4L
 ```
