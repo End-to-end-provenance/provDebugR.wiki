@@ -20,10 +20,9 @@ debug.variable(..., val.type = "all", script.num = "all", all = FALSE)
 
 The parameters of this function are:
 * `...` The variable names to be queried.
-* `val.type` Optional. If not "all", this filters the results to contain 
+* `val.type` If not "all", this filters the results to contain 
 only instances where the valType (container or type) has the queried type.
-* `script.num` The script number of the queried variables. 
-Defaults to script number 1 (main script).
+* `script.num` The script number of the queried variables. Defaults to "all".
 * `all` If TRUE, results for all variables of the specified script will be returned.
 
 Only 1 script number and/or valType may be queried per function call.
